@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NATL × MIT Media Lab follow-up from the June 4 meeting: different explorations for a multi-sensory responsive flower—motion, scent, and collaboration methods.">
+  <title>NATL Flower Installation · MIT Media Lab · June 4 meeting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">NATL × MIT Media Lab · June 4 meeting</p>
+      <h1>A responsive flower for a multi-sensory installation</h1>
+      <p class="lead">
+        At our June 4 meeting we explored what MIT can bring to
+        <a href="https://natltwins.com/" target="_blank" rel="noopener noreferrer">NATL</a>’s 3D-printed flower—
+        <strong>different explorations</strong> we can shape into collaboration and build together.
+        The installation can transform both the artwork and everyday interaction: opening from
+        <strong>ambient data</strong> (humidity, light, temperature) or <strong>body data</strong> (heat, proximity, breath),
+        with <strong>scent and motion in one piece</strong>—at happiness centers, resorts, festivals, or NATL’s scale in Shanghai and beyond.
+      </p>
+      <nav class="header-nav" aria-label="Page sections">
+        <a href="#natl-flower">NATL flower</a>
+        <a href="#featured-call">From the meeting</a>
+        <a href="#options">Explorations</a>
+        <a href="#smell">Smell</a>
+        <a href="#collaboration">Methods</a>
+        <a href="#artists">Exhibitions</a>
+        <a href="#precedents">More research</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="natl-flower" class="natl-showcase" aria-labelledby="natl-flower-heading">
+      <div class="natl-showcase-intro">
+        <div>
+          <h2 id="natl-flower-heading">The NATL flower</h2>
+          <p>
+            Installation centerpiece from
+            <a href="https://natltwins.com/" target="_blank" rel="noopener noreferrer">natltwins.com</a>.
+            MIT Media Lab research targets making this form open and respond—without changing its visual identity.
+          </p>
+        </div>
+      </div>
+      <div class="natl-gallery">
+        <figure class="natl-figure natl-figure--hero">
+          <img src="assets/natl/flower-2026-03-main.webp" alt="NATL responsive flower sculpture, March 2026" width="1000" height="1000" loading="eager">
+          <figcaption>Current concept (2026)</figcaption>
+        </figure>
+        <figure class="natl-figure">
+          <img src="assets/natl/flower-2025-12-a.webp" alt="NATL flower prototype" width="1000" height="1000" loading="lazy">
+          <figcaption>Prototype study</figcaption>
+        </figure>
+        <figure class="natl-figure">
+          <img src="assets/natl/flower-2025-12-b.webp" alt="NATL flower detail" width="1000" height="1000" loading="lazy">
+          <figcaption>Detail view</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="featured-call" aria-labelledby="featured-call-heading">
+      <h2 id="featured-call-heading">Directions we explored together</h2>
+      <p class="section-lead">Three MIT research paths we walked through at the June 4 meeting—different explorations that can also combine.</p>
+      <ul class="gallery featured-call">
+        <li>
+          <a class="gallery-card gallery-card--relevant gallery-card--featured" href="https://tangible.media.mit.edu/project/biologic/" target="_blank" rel="noopener noreferrer">
+            <div class="thumb">
+              <img src="assets/thumbnails/biologic.jpg" alt="bioLogic project thumbnail" width="400" height="400">
+            </div>
+            <div class="body">
+              <h3>bioLogic</h3>
+              <p class="relevance">Body heat and humidity open a living “second skin”—our first example at the meeting.</p>
+              <p class="desc">Bio-printed living cells on films; wearable-scale response without motors (CHI 2015).</p>
+              <span class="cta">View project →</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="gallery-card gallery-card--relevant gallery-card--featured" href="https://tangible.media.mit.edu/project/transformative-appetite/" target="_blank" rel="noopener noreferrer">
+            <div class="thumb">
+              <img src="assets/thumbnails/transformative-appetite.jpg" alt="Transformative Appetite project thumbnail" width="400" height="400">
+            </div>
+            <div class="body">
+              <h3>Transformative Appetite</h3>
+              <p class="relevance">A completely different direction—3D transformable edible interfaces (e.g. pasta).</p>
+              <p class="desc">Flat printed substrates fold into 3D when hydrated; future-of-food analogy to blooming (CHI 2017).</p>
+              <span class="cta">View project →</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="gallery-card gallery-card--relevant gallery-card--featured" href="https://yueyang.design/snapinflatables/" target="_blank" rel="noopener noreferrer">
+            <div class="thumb">
+              <img src="assets/thumbnails/snapinflatables.png" alt="SnapInflatables project thumbnail" width="400" height="400">
+            </div>
+            <div class="body">
+              <h3>SnapInflatables</h3>
+              <p class="relevance">Air-pump actuation; snap-through opening—proof of concept, tunable and scalable.</p>
+              <p class="desc">Heat-sealed inflatables with dramatic bloom; live demo available at the MIT Media Lab (CHI 2024).</p>
+              <span class="badge-demo">Demo available at MIT Media Lab</span>
+              <span class="cta">View project →</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="multisensory" class="multisensory-panel" aria-labelledby="multisensory-heading">
+      <h2 id="multisensory-heading">One installation, multiple senses</h2>
+      <p>
+        The NATL flower can unite <strong>smell, visual form, and interactive materials</strong> in a single artistic installation—
+        climate-driven bloom, presence-driven textiles, snap inflatables, generative scent, or an edible path—not as separate demos but as one experience visitors feel in the body.
+        Collaboration can draw on MIT-wide research (Media Lab, MIT Museum, and partner groups), not only one lab.
+      </p>
+    </section>
+
+    <section id="options" aria-labelledby="options-heading">
+      <h2 id="options-heading">Different explorations</h2>
+      <p class="section-lead">Distinct paths from MIT research—not a single pick-one menu; explorations can combine. Each maps to published work (see <a href="#precedents">more research</a>).</p>
+      <div class="options">
+        <article class="option-card">
+          <h3>Climate bloom</h3>
+          <p class="option-trigger"><span>Trigger</span> Humidity, moisture, temperature</p>
+          <p class="option-motion"><span>Motion</span> Petals unfold as the material takes up water or swells</p>
+          <p class="option-why"><span>Why these projects</span> Aguahoja and related prints—organic forms that respond to the environment without motors.</p>
+        </article>
+        <article class="option-card">
+          <h3>Presence bloom</h3>
+          <p class="option-trigger"><span>Trigger</span> Body heat, proximity, breath</p>
+          <p class="option-motion"><span>Motion</span> Petals or textile surfaces open when a visitor nears</p>
+          <p class="option-why"><span>Why these projects</span> bioLogic, FibeRobo—biology and fibers that actuate on human-scale signals (shown first at the meeting).</p>
+        </article>
+        <article class="option-card">
+          <h3>Snap bloom</h3>
+          <p class="option-trigger"><span>Trigger</span> Sensor threshold (ambient or biological) + air pump</p>
+          <p class="option-motion"><span>Motion</span> Fast, dramatic opening—inflatable snap-through; tunable interactions</p>
+          <p class="option-why"><span>Why these projects</span> SnapInflatables—demo at the Lab; PneUI, Printflatables for scale and soft structure.</p>
+        </article>
+        <article class="option-card option-card--accent">
+          <h3>Scent bloom</h3>
+          <p class="option-trigger"><span>Trigger</span> Visitor presence (like MIT Museum hood)</p>
+          <p class="option-motion"><span>Motion + smell</span> Petals open as fragrance releases—extinct, designed, or imagined notes</p>
+          <p class="option-why"><span>Why this direction</span> MIT Museum precedent plus generative scent research—see <a href="#smell">smell at MIT</a>.</p>
+        </article>
+        <article class="option-card">
+          <h3>Edible bloom</h3>
+          <p class="option-trigger"><span>Trigger</span> Hydration, cooking, or serving</p>
+          <p class="option-motion"><span>Motion</span> Flat printed form → 3D consumable shape</p>
+          <p class="option-why"><span>Why this project</span> Transformative Appetite—alternate future-of-food direction we surfaced at the meeting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="smell" class="smell-highlight" aria-labelledby="smell-heading">
+      <article class="smell-card">
+        <a class="smell-card-media" href="https://noseprose.com/2023/08/20/fragrant-exhibits-at-the-mit-museum/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/thumbnails/resurrecting-the-sublime.jpg" alt="Resurrecting the Sublime installation at MIT Museum" width="800" height="500" loading="lazy">
+        </a>
+        <div class="smell-card-body">
+          <p class="smell-eyebrow">MIT Museum · Generative scent · Multi-sensory</p>
+          <h2 id="smell-heading">Smell at MIT—for extinct flowers and ones that never existed</h2>
+          <p>
+            <strong>Resurrecting the Sublime</strong> (2019) in the MIT Museum’s <em>Gene Cultures</em> gallery: visitors step under a
+            presence-activated smell diffusion hood and experience a reconstructed fragrance of
+            <em>Orbexilum stipulatum</em>—a flower last seen in 1881—while watching its lost landscape on video.
+            DNA from Harvard Herbaria specimens → synthetic biology → scent reconstruction—installation design by Alexandra Daisy Ginsberg.
+          </p>
+          <ul class="smell-points">
+            <li><strong>Extinct flower</strong>—proven museum path: presence, hood, reverse-engineered scent paired with moving image.</li>
+            <li><strong>Novel species</strong>—what would a flower that never existed smell like? Generative scent design is in active research at MIT (happiness, multimodal experience).</li>
+            <li><strong>Research output</strong>—smell × motion × other modalities; a NATL installation can support rigorous user studies and publication targets such as CHI (Human-Computer Interaction).</li>
+          </ul>
+          <p>
+            For NATL, opening motion can pair with timed or proximity-triggered scent—not only sight and touch—in one flower-led installation.
+          </p>
+          <ul class="smell-links">
+            <li><a href="https://noseprose.com/2023/08/20/fragrant-exhibits-at-the-mit-museum/" target="_blank" rel="noopener noreferrer">Fragrant exhibits at the MIT Museum (Nose Prose) →</a></li>
+            <li><a href="https://www.resurrectingthesublime.com/about" target="_blank" rel="noopener noreferrer">Resurrecting the Sublime →</a></li>
+            <li><a href="https://daisyginsberg.com/work/resurrecting-the-sublime" target="_blank" rel="noopener noreferrer">Alexandra Daisy Ginsberg →</a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="collaboration" class="collaboration-section" aria-labelledby="collaboration-heading">
+      <h2 id="collaboration-heading">Collaboration methods</h2>
+      <p class="section-lead">Ways we discussed working together at the meeting—not a one-way vendor brief.</p>
+      <div class="collaboration-grid">
+        <article class="collaboration-card">
+          <h3>Roles on the NATL project</h3>
+          <p>MIT can participate as a <strong>technical advisor</strong> or as a <strong>technical artist</strong> embedded in your creative direction—aligned with how you want the flower authored and credited.</p>
+        </article>
+        <article class="collaboration-card">
+          <h3>Research team</h3>
+          <p>Typically a lead researcher, faculty advisors, and student builders—team scale from about <strong>3 to 16 people</strong> depending on fabrication depth, sensing, scent integration, and venue requirements.</p>
+        </article>
+        <article class="collaboration-card">
+          <h3>MIT deliverables</h3>
+          <p>Working installation, documentation, and—where appropriate—a rigorous <strong>user study</strong>. Peer-reviewed venues such as <strong>CHI</strong> are realistic targets when the interaction story is strong; parallel smell research may also feed publication pipelines.</p>
+        </article>
+        <article class="collaboration-card">
+          <h3>NATL deliverables</h3>
+          <p>Artistic vision, venue, and scale—happiness centers, resorts, festivals, or large public experiences. The Lab brings shape-changing interfaces, printing, sensing, and MIT-wide partners (e.g. museum smell exhibits).</p>
+        </article>
+      </div>
+      <p class="collaboration-note">
+        Few places publish <em>both</em> fabrication recipes and interaction design in peer-reviewed work—so NATL gets de-risked options, not mock-ups.
+        That fits NATL’s Nature · Art · Technology · Lifestyle mission.
+      </p>
+    </section>
+
+    <section id="artists" aria-labelledby="artists-heading">
+      <h2 id="artists-heading">Exhibitions &amp; festivals</h2>
+      <p class="section-lead">
+        The Lab ships <strong>public exhibitions</strong> with artists and designers—precedent for a NATL flower at festival or museum scale.
+      </p>
+      <ul class="gallery gallery--exhibitions">
+        <li>
+          <a class="gallery-card gallery-card--relevant" href="https://tangible.media.mit.edu/project/radical-atoms-exhibition-at-ars-electronica/" target="_blank" rel="noopener noreferrer">
+            <div class="thumb">
+              <img src="assets/thumbnails/radical-atoms-ars.jpg" alt="Radical Atoms Exhibition at Ars Electronica" width="400" height="400">
+            </div>
+            <div class="body">
+              <h3>Radical Atoms · Ars Electronica 2016</h3>
+              <p class="relevance">Festival themed on Tangible Media—many shape-changing projects on display together.</p>
+              <p class="desc">Ars Electronica Center exhibition of Tangible Media prototypes—inForm, bioLogic, Music Bottles—with Carlo Ratti and Joachim Sauter.</p>
+              <span class="cta">View project →</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="gallery-card" href="https://tangible.media.mit.edu/project/biologic-media-lab-exhibition/" target="_blank" rel="noopener noreferrer">
+            <div class="thumb">
+              <img src="assets/thumbnails/biologic-exhibition.jpg" alt="bioLogic Media Lab Exhibition" width="400" height="400">
+            </div>
+            <div class="body">
+              <h3>bioLogic · Media Lab exhibition</h3>
+              <p class="relevance">Living, responsive materials presented as installation art on campus.</p>
+              <p class="desc">bioLogic showcased at the MIT Media Lab—wearable “second skin” that opens with body heat, bridging biology and interaction design.</p>
+              <span class="cta">View project →</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="gallery-card" href="https://tangible.media.mit.edu/project/icc-2000-tangible-bits-exhibition/" target="_blank" rel="noopener noreferrer">
+            <div class="thumb">
+              <img src="assets/thumbnails/tangible-bits-icc.jpg" alt="Tangible Bits exhibition at ICC" width="400" height="400">
+            </div>
+            <div class="body">
+              <h3>Tangible Bits · ICC 2000</h3>
+              <p class="relevance">Decades of Lab × artist museum partnerships worldwide.</p>
+              <p class="desc">Early Tangible Bits exhibition at NTT InterCommunication Center, Tokyo—precedent for immersive, physical-digital installations.</p>
+              <span class="cta">View project →</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <p class="artists-note">
+        <a href="https://tangible.media.mit.edu/vision/" target="_blank" rel="noopener noreferrer">Radical Atoms vision</a> —
+        the through-line from these exhibitions to a responsive NATL flower.
+      </p>
+    </section>
+
+    <section id="precedents" class="precedents-archive" aria-labelledby="precedents-heading">
+      <h2 id="precedents-heading">More MIT research (reference)</h2>
+      <p class="gallery-intro">
+        Full project list for due diligence—we surfaced a subset at the meeting. Expand to browse links and thumbnails.
+      </p>
+
+      <details class="details-archive">
+        <summary>Expand full project list</summary>
+
+        <h3 class="gallery-group">Most relevant to a responsive blooming flower</h3>
+        <ul class="gallery">
+          <li>
+            <a class="gallery-card gallery-card--relevant" href="https://tangible.media.mit.edu/project/biologic/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/biologic.jpg" alt="bioLogic project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>bioLogic</h3>
+                <p class="relevance">Human biology → shape change: flaps open with body heat and sweat.</p>
+                <p class="desc">Bio-printed living cells on films—wearable “second skin” that responds to humidity and temperature (CHI 2015).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card gallery-card--relevant" href="https://tangible.media.mit.edu/project/transformative-appetite/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/transformative-appetite.jpg" alt="Transformative Appetite project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>Transformative Appetite</h3>
+                <p class="relevance">Environmental moisture → bloom: flat films fold into 3D form when hydrated.</p>
+                <p class="desc">Printed edible substrates with simulation-driven folding—direct analogy to petals opening in humidity (CHI 2017).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card gallery-card--relevant" href="https://yueyang.design/snapinflatables/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/snapinflatables.png" alt="SnapInflatables project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>SnapInflatables</h3>
+                <p class="relevance">Dramatic petal-like motion: snap-through opening with tunable force and sensitivity.</p>
+                <p class="desc">Heat-sealed inflatables for rapid, passive blooming—design tool for geometry and inflation (CHI 2024).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card gallery-card--relevant" href="https://www.media.mit.edu/projects/aguahoja/overview/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/aguahoja.jpg" alt="Aguahoja project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>Aguahoja</h3>
+                <p class="relevance">Ambient humidity → material response; organic, architectural printed forms.</p>
+                <p class="desc">Cellulose- and chitin-based prints that change with moisture—natural aesthetic for botanical installations (Mediated Matter).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card gallery-card--relevant" href="https://www.media.mit.edu/projects/fiberobo/overview/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/fiberobo.jpg" alt="FibeRobo project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>FibeRobo</h3>
+                <p class="relevance">Body temperature → silent fiber actuation; textile petals or stamen elements.</p>
+                <p class="desc">Shape-changing fibers compatible with weaving and knitting—wearable-scale biological response (Media Lab).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card gallery-card--relevant" href="https://tangible.media.mit.edu/project/printflatables/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/printflatables.jpg" alt="Printflatables project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>Printflatables</h3>
+                <p class="relevance">Human-scale floral sculpture: 3D form from flat printed panels + inflation.</p>
+                <p class="desc">Large inflatable structures from thermal-sealed fabric—path to a room-sized bloom (CHI).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <h3 class="gallery-group">Additional Tangible Media Group research</h3>
+        <ul class="gallery">
+          <li>
+            <a class="gallery-card" href="https://tangible.media.mit.edu/project/millimorph/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/millimorph.jpg" alt="milliMorph project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>milliMorph</h3>
+                <p class="relevance">Fine, fast petal motion via millimeter fluidic channels.</p>
+                <p class="desc">Thin-film fluid-driven shape change for haptics and small actuated surfaces (UIST 2019).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://tangible.media.mit.edu/project/aeromorph/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/aeromorph.jpg" alt="aeroMorph project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>aeroMorph</h3>
+                <p class="relevance">Programmable curved petals via inflatable, heat-sealed films.</p>
+                <p class="desc">CNC heat-sealed inflatables with simulation-driven folding (UIST 2016).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://tangible.media.mit.edu/project/pneui/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/pneui.jpg" alt="PneUI project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>PneUI</h3>
+                <p class="relevance">Soft petals with integrated touch sensing and pneumatic actuation.</p>
+                <p class="desc">Pneumatic composites that sense and change shape—interactive bloom on contact (UIST).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://tangible.media.mit.edu/project/autoinflatables/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/autoinflatables.jpg" alt="Auto-inflatables project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>Auto-inflatables</h3>
+                <p class="relevance">Self-opening structures without external pumps—pop-up bloom.</p>
+                <p class="desc">Chemical inflation activates printed forms with no continuous power (UIST).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://tangible.media.mit.edu/project/defextiles/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/defextiles.jpg" alt="DefeXtiles project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>DefeXtiles</h3>
+                <p class="relevance">Delicate, flexible petal textures on standard 3D printers.</p>
+                <p class="desc">Quasi-woven flexible prints via controlled under-extrusion (UIST 2020).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://tangible.media.mit.edu/project/chainform/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/chainform.jpg" alt="ChainFORM project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>ChainFORM</h3>
+                <p class="relevance">Stem or vine elements that move and sense along a printed chain.</p>
+                <p class="desc">Modular linear shape-changing hardware with integrated I/O (UIST 2016).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <h3 class="gallery-group">Broader MIT fabrication research</h3>
+        <ul class="gallery">
+          <li>
+            <a class="gallery-card" href="https://selfassemblylab.mit.edu/4d-printing" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/4d-printing.jpg" alt="4D Printing project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>4D Printing</h3>
+                <p class="relevance">Printed petals transform after fabrication when exposed to water or heat.</p>
+                <p class="desc">Multi-material prints that change shape over time off the build plate (Self-Assembly Lab).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://selfassemblylab.mit.edu/rapid-liquid-printing" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/rapid-liquid-printing.jpg" alt="Rapid Liquid Printing project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>Rapid Liquid Printing</h3>
+                <p class="relevance">Large, soft botanical forms printed quickly at installation scale.</p>
+                <p class="desc">Industrial materials drawn in gel—furniture- and sculpture-scale (Self-Assembly Lab).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a class="gallery-card" href="https://www.media.mit.edu/projects/hybrid-living-materials/overview/" target="_blank" rel="noopener noreferrer">
+              <div class="thumb">
+                <img src="assets/thumbnails/hybrid-living-materials.png" alt="Hybrid Living Materials project thumbnail" width="400" height="400">
+              </div>
+              <div class="body">
+                <h3>Hybrid Living Materials</h3>
+                <p class="relevance">Living printed surfaces that change appearance in response to chemical signals.</p>
+                <p class="desc">3D-printed objects with programmable bacterial expression on the surface (Mediated Matter).</p>
+                <span class="cta">View project →</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Installation concept and flower imagery by <a href="https://natltwins.com/" target="_blank" rel="noopener noreferrer">NATL</a> (Nature · Art · Technology · Lifestyle).
+      <em>Resurrecting the Sublime</em> image via
+      <a href="https://www.resurrectingthesublime.com/" target="_blank" rel="noopener noreferrer">resurrectingthesublime.com</a>.
+      Research images courtesy of
+      <a href="https://tangible.media.mit.edu/" target="_blank" rel="noopener noreferrer">Tangible Media Group</a>,
+      <a href="https://selfassemblylab.mit.edu/" target="_blank" rel="noopener noreferrer">MIT Self-Assembly Lab</a>,
+      <a href="https://yueyang.design/" target="_blank" rel="noopener noreferrer">Yue Yang</a>, and the
+      <a href="https://www.media.mit.edu/" target="_blank" rel="noopener noreferrer">MIT Media Lab</a>.
+    </p>
+    <p>NATL × MIT Media Lab · June 4 meeting</p>
+  </footer>
+</body>
+</html>
